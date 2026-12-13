@@ -123,3 +123,4 @@ No, it runs at the host project rate, but resampling the project later can chang
 Uad Fairchild 670 is a Universal Audio product, and Fairchild is a trademark of its respective owner. This page describes plugin usage only and is not affiliated with or endorsed by Universal Audio.
 
 <!-- m:ef0dd5b2c0 -->
+
